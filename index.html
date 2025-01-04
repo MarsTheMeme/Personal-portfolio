@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mario Calderon | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> 
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating "Get in Touch" Button -->
+    <a href="#contact" class="floating-btn" id="floating-btn">Get in Touch</a>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo"><a href="#home" class="logo-link">Mario Calderon</a></div>
+            <input type="checkbox" id="toggle-menu">
+            <label for="toggle-menu" class="menu-icon"><i class="fa fa-bars"></i></label>
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Wrapper for Scroll Snap -->
+    <div class="main-content">
+
+        <!-- Home Section -->
+        <section id="home" class="section home-section">
+            <!-- Canvas for Fluid Animation -->
+            <canvas id="fluid-canvas"></canvas>
+            <div class="container">
+                <div class="home-content">
+                    <h1>Hi, I'm <span class="highlight">Mario Calderon</span></h1>
+                    <p>Software Engineer passionate about building efficient and scalable applications.</p>
+                    <a href="#contact" class="btn" id="home-get-in-touch">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <div class="about-image fly-in">
+                        <img src="your-photo.jpg" alt="Mario Calderon">
+                    </div>
+                    <div class="about-text fly-in">
+                        <p>
+                            I am a Computer Science student at the University of Central Florida with a 3.5 GPA. With experience in various programming languages and technologies, I have worked on projects ranging from web development to cloud-based applications. I'm passionate about developing efficient and scalable software solutions.
+                        </p>
+                        <!-- Programming Languages Cards -->
+                        <div class="language-cards">
+                            <div class="card fly-in">
+                                <i class="fab fa-python"></i>
+                                <h3>Python</h3>
+                            </div>
+                            <div class="card fly-in">
+                                <i class="fab fa-js-square"></i>
+                                <h3>JavaScript</h3>
+                            </div>
+                            <div class="card fly-in">
+                                <i class="fas fa-code"></i>
+                                <h3>C++</h3>
+                            </div>
+                            <div class="card fly-in">
+                                <i class="fab fa-java"></i>
+                                <h3>Java</h3>
+                            </div>
+                            <!-- Add more cards as needed -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2>Technical Skills</h2>
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-card fly-in">
+                        <h3>Languages</h3>
+                        <ul>
+                            <li>C/C++</li>
+                            <li>Python</li>
+                            <li>JavaScript</li>
+                            <li>C#</li>
+                            <li>SQL</li>
+                        </ul>
+                    </div>
+                    <!-- Frameworks/Tools -->
+                    <div class="skill-card fly-in">
+                        <h3>Frameworks & Tools</h3>
+                        <ul>
+                            <li>Node.js</li>
+                            <li>Docker</li>
+                            <li>Git</li>
+                            <li>Agile</li>
+                            <li>VB.NET</li>
+                        </ul>
+                    </div>
+                    <!-- Technologies -->
+                    <div class="skill-card fly-in">
+                        <h3>Technologies</h3>
+                        <ul>
+                            <li>AWS</li>
+                            <li>REST APIs</li>
+                            <li>Microservices</li>
+                            <li>CI/CD</li>
+                        </ul>
+                    </div>
+                    <!-- Software Engineering -->
+                    <div class="skill-card fly-in">
+                        <h3>Software Engineering</h3>
+                        <ul>
+                            <li>Data Structures</li>
+                            <li>Algorithms</li>
+                            <li>Full-stack Development</li>
+                            <li>Testing & Debugging</li>
+                            <li>System Implementation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card fly-in">
+                        <div class="project-content">
+                            <h3>Parking Management Simulator</h3>
+                            <p>
+                                Developed a parking management system using C++ and SQL, integrating cloud-based architecture for real-time data processing to meet dynamic client needs.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card fly-in">
+                        <div class="project-content">
+                            <h3>Automated Task Scheduler</h3>
+                            <p>
+                                Designed and implemented an automated scheduling system using Node.js and SQL, reducing manual workflow management by 50%.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Add more project cards as needed -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h2>Experience</h2>
+                <div class="experience-grid">
+                    <!-- Experience 1 -->
+                    <div class="experience-card fly-in">
+                        <h3>Orientation Leader</h3>
+                        <h4>University of Central Florida | Orlando, FL</h4>
+                        <h5>April 2024 - Present</h5>
+                        <ul>
+                            <li>Led public speaking sessions with audiences up to 1,000, developing strong verbal communication skills.</li>
+                            <li>Collaborated with Academic Coaches to understand student needs, mirroring the process of working closely with stakeholders to ensure project success.</li>
+                            <li>Mentored over 200 students, improving engagement and retention, demonstrating leadership and ability to manage responsibilities across dynamic teams.</li>
+                            <li>Promoted within 3 months based on problem-solving and adaptability, skills crucial for responding to changing project requirements in client environments.</li>
+                        </ul>
+                    </div>
+                    <!-- Experience 2 -->
+                    <div class="experience-card fly-in">
+                        <h3>Freelance Web Developer</h3>
+                        <h4>Fiverr | Miami, FL</h4>
+                        <h5>May 2020 - Present</h5>
+                        <ul>
+                            <li>Developed and deployed over 20 custom web applications using C++, Python, and JavaScript, with a strong focus on client-specific implementations.</li>
+                            <li>Worked directly with clients to gather requirements and configure applications using industry-standard tools such as Docker and Agile methodologies.</li>
+                            <li>Applied defensive programming techniques and optimized SQL queries to reduce errors and enhance system performance.</li>
+                            <li>Led testing and troubleshooting efforts, ensuring high-quality deliverables and adapting to client-specific needs.</li>
+                        </ul>
+                    </div>
+                    <!-- Add more experience cards as needed -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <div class="contact-content">
+                    <p><strong>Email:</strong> <a href="mailto:ma873019@ucf.edu">ma873019@ucf.edu</a></p>
+                    <p><strong>Phone:</strong> 786-222-2195</p>
+                    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mario-calderon-895467250/">linkedin.com/in/mario-calderon</a></p>
+                    <p><strong>GitHub:</strong> <a href="https://github.com/MarsTheMeme">github.com/MarsTheMeme</a></p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Mario Calderon</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
